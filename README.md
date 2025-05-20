@@ -3,7 +3,7 @@
 Olá, sou Carlos Eduardo Nishi, estudante da UTFPR do campus de Toledo - PR, atualmente no quarto periodo do curso de Tecnologia de Sistemas para Internet.
 Tenho hobbies como planejar otimização de algoritmos, estudar investimentos e assistir vídeos de programadores relatando suas experiências no mercado de trabalho.
 
-![alt text](foto_pessoal.png)
+![Foto de Carlos Eduardo Nishi](foto_pessoal.png)
 
 ## Sprints 
 
