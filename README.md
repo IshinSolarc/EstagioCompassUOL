@@ -3,12 +3,18 @@
 ![Foto de Carlos Eduardo Nishi](foto_pessoal.png)
 
 👋 Olá, sou Carlos Eduardo Nishi.
+
 🎓 Estudante da UTFPR – campus Toledo (PR).
+
 📚 Atualmente no 4º período do curso de Tecnologia em Sistemas para Internet.
+
 🧠 Meus hobbies incluem:
-  🧩 Planejar otimização de algoritmos
-  💰 Estudar investimentos
-  💻 Assistir vídeos de programadores compartilhando experiências no mercado de trabalho
+  
+- 🧩 Estudar algoritmos
+
+- 💰 Estudar investimentos
+
+- 💻 Assistir vídeos de programadores compartilhando experiências no mercado de trabalho
 
 ## Sprints 
 
