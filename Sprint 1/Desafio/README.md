@@ -64,12 +64,21 @@
 
 # Outras Evidências
 **Consulta Dimensão Cliente:**
+
 ![Consulta dim_cliente](../Evidencias/ConsultaDimCliente.png)
+
 **Consulta Dimensão Vendedor:**
+
 ![Consulta dim_vendedor](../Evidencias/ConsultaDimVendedor.png)
+
 **Consulta Dimensão Combustível:**
+
 ![Consulta dim_combustivel](../Evidencias/ConsultaDimCombustivel.png)
+
 **Consulta Dimensão Carro:**
+
 ![Consulta dim_carro](../Evidencias/ConsultaDimCarro.png)
+
 **Consulta Fato Locação:**
+
 ![Consulta fato_locacao](../Evidencias/ConsultaFatoLocacao.png)
