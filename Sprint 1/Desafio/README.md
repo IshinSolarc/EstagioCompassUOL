@@ -34,12 +34,12 @@
 
 ### Etapa 2 - Criação de um Modelo Dimensional
 1. Após criar o modelo relacional, eu analisei quais tabelas poderiam ser utilizadas para criar um modelo dimensional.
-2. Eu decidi separar de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo feito pelo instrutor.
+2. Eu decidi separar seguindo o modelo dimensional Star Schema, de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo feito pelo instrutor.
 3. As views de dimensão criadas foram:
-   - **dim_carro**: Contém informações sobre os carros, como id, marca, modelo, classificação, ano, km e idCombustivel.
    - **dim_cliente**: Contém informações sobre os clientes, como id, nome, cidade, estado e país.
    - **dim_vendedor**: Contém informações sobre os vendedores, como id, nome, sexo e estado.
-    - **dim_combustivel**: Contém informações sobre os combustíveis, como id e tipo.
+   - **dim_combustivel**: Contém informações sobre os combustíveis, como id e tipo.
+   - **dim_carro**: Contém informações sobre os carros, como id, marca, modelo, classificação, ano, km e idCombustivel.
 4. A view de fato criada foi:
     - **fatoLocacao**: Contém informações sobre as locações, como id, id do cliente, id do vendedor, id do carro, carroKm, data de locação, horario de locação, data da entrega, horário da entrega, quantidade de dias e valor diario.
 5. Um exemplo de código SQL utilizado para criar uma das views de dimensão foi:
