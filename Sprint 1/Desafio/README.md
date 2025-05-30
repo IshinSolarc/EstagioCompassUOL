@@ -22,7 +22,7 @@
     ```
     Onde é criado a tabela combustivel, com a coluna idCombustivel como chave primária e tipoCombustivel como uma coluna de texto.
 
-4. Após criar as tabelas, eu percebi que poderiam ocorrer duplicações repetições de ids dos carros ao colocar carroKm como uma coluna da tabela carro, já que o atributo era diferente toda vez que o mesmo carro passa pelo evento de locação, então eu decidi realocar o carroKm para a tabela de locação, já que é um dado que muda a cada locação, assim cada locação tem seu registro de quilometragem do carro, prevenindo duplicações de dados na tabela carro, toda vez que o evento ocorre.
+4. Após criar as tabelas, eu percebi que poderiam ocorrer duplicações de ids dos carros ao colocar carroKm como uma coluna da tabela carro, já que o atributo era diferente toda vez que o mesmo carro passa pelo evento de locação, então eu decidi realocar o carroKm para a tabela de locação, já que é um dado que muda a cada locação, assim cada locação tem seu registro de quilometragem do carro, prevenindo duplicações de dados na tabela carro, toda vez que o evento ocorre.
 
     O código SQL resultante para a criação de todas as tabelas poder ser encontrado no arquivo [ModeloRelacional.sql](./ModeloRelacional.sql)
 
@@ -34,12 +34,12 @@
 
 ### Etapa 2 - Criação de um Modelo Dimensional
 1. Após criar o modelo relacional, eu analisei quais tabelas poderiam ser utilizadas para criar um modelo dimensional.
-2. Eu decidi separar de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo.
+2. Eu decidi separar seguindo o modelo dimensional Star Schema, de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo feito pelo instrutor.
 3. As views de dimensão criadas foram:
-   - **dim_carro**: Contém informações sobre os carros, como id, marca, modelo, classificação, ano, km e idCombustivel.
    - **dim_cliente**: Contém informações sobre os clientes, como id, nome, cidade, estado e país.
    - **dim_vendedor**: Contém informações sobre os vendedores, como id, nome, sexo e estado.
-    - **dim_combustivel**: Contém informações sobre os combustíveis, como id e tipo.
+   - **dim_combustivel**: Contém informações sobre os combustíveis, como id e tipo.
+   - **dim_carro**: Contém informações sobre os carros, como id, marca, modelo, classificação, ano, km e idCombustivel.
 4. A view de fato criada foi:
     - **fatoLocacao**: Contém informações sobre as locações, como id, id do cliente, id do vendedor, id do carro, carroKm, data de locação, horario de locação, data da entrega, horário da entrega, quantidade de dias e valor diario.
 5. Um exemplo de código SQL utilizado para criar uma das views de dimensão foi:
@@ -64,12 +64,21 @@
 
 # Outras Evidências
 **Consulta Dimensão Cliente:**
+
 ![Consulta dim_cliente](../Evidencias/ConsultaDimCliente.png)
+
 **Consulta Dimensão Vendedor:**
+
 ![Consulta dim_vendedor](../Evidencias/ConsultaDimVendedor.png)
+
 **Consulta Dimensão Combustível:**
+
 ![Consulta dim_combustivel](../Evidencias/ConsultaDimCombustivel.png)
+
 **Consulta Dimensão Carro:**
+
 ![Consulta dim_carro](../Evidencias/ConsultaDimCarro.png)
+
 **Consulta Fato Locação:**
+
 ![Consulta fato_locacao](../Evidencias/ConsultaFatoLocacao.png)
