@@ -34,7 +34,7 @@
 
 ### Etapa 2 - Criação de um Modelo Dimensional
 1. Após criar o modelo relacional, eu analisei quais tabelas poderiam ser utilizadas para criar um modelo dimensional.
-2. Eu decidi separar de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo.
+2. Eu decidi separar de forma similar ao modelo relacional, criando views assim como foi instruído no vídeo feito pelo instrutor.
 3. As views de dimensão criadas foram:
    - **dim_carro**: Contém informações sobre os carros, como id, marca, modelo, classificação, ano, km e idCombustivel.
    - **dim_cliente**: Contém informações sobre os clientes, como id, nome, cidade, estado e país.
