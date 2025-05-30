@@ -22,7 +22,7 @@
     ```
     Onde é criado a tabela combustivel, com a coluna idCombustivel como chave primária e tipoCombustivel como uma coluna de texto.
 
-4. Após criar as tabelas, eu percebi que poderiam ocorrer duplicações repetições de ids dos carros ao colocar carroKm como uma coluna da tabela carro, já que o atributo era diferente toda vez que o mesmo carro passa pelo evento de locação, então eu decidi realocar o carroKm para a tabela de locação, já que é um dado que muda a cada locação, assim cada locação tem seu registro de quilometragem do carro, prevenindo duplicações de dados na tabela carro, toda vez que o evento ocorre.
+4. Após criar as tabelas, eu percebi que poderiam ocorrer duplicações de ids dos carros ao colocar carroKm como uma coluna da tabela carro, já que o atributo era diferente toda vez que o mesmo carro passa pelo evento de locação, então eu decidi realocar o carroKm para a tabela de locação, já que é um dado que muda a cada locação, assim cada locação tem seu registro de quilometragem do carro, prevenindo duplicações de dados na tabela carro, toda vez que o evento ocorre.
 
     O código SQL resultante para a criação de todas as tabelas poder ser encontrado no arquivo [ModeloRelacional.sql](./ModeloRelacional.sql)
 
