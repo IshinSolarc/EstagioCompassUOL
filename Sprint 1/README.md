@@ -1,4 +1,3 @@
-# Instruções
 # Resumo
 
 **Engenharia de Dados:** Nesta sprint, aprendi conceitos fundamentais de Engenharia de Dados, incluindo a importância da modelagem de dados, ETL (Extração, Transformação e Carga) e a diferença entre Data Lakes e Data Warehouses. Compreendi como os dados são armazenados para análise para futuras decisões de negócios.
