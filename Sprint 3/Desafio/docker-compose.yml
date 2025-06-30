@@ -1,0 +1,22 @@
+services:
+  limpeza:
+    build:
+      context: ./limpeza
+      dockerfile: Dockerfile
+    volumes:
+      - ./volume:/volume
+    environment:
+      - PYTHONUNBUFFERED=1
+    container_name: limpeza-container
+
+  analise:
+    build:
+      context: ./analise
+      dockerfile: Dockerfile
+    volumes:
+      - ./volume:/volume
+    depends_on:
+      - limpeza
+    environment:
+      - PYTHONUNBUFFERED=1
+    container_name: analise-container
