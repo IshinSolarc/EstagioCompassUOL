@@ -67,16 +67,19 @@
    with open('/volume/respostas.txt', 'w') as f:
        artista_mais_faturamento = df.groupby('Artist')['Actual gross'].mean().idxmax()
        media_faturamento = df.groupby('Artist')['Actual gross'].mean().max()
-       f.write(f"Artista com maior média de faturamento: {artista_mais_faturamento} (${media_faturamento:,.2f})\n")
+       f.write("Q1:\n\n")
+       f.write(f"--- Artista com maior média de faturamento: {artista_mais_faturamento} (${media_faturamento:,.2f})\n")
 
        turne_ano_unico = df[df['Start year'] == df['End year']]
        turne_maior_media = turne_ano_unico.groupby('Tour title')['Average gross'].mean().idxmax()
        media_turne_maior = turne_ano_unico.groupby('Tour title')['Average gross'].mean().max()
-       f.write(f"Turnê com maior média de faturamento bruto em um único ano: {turne_maior_media} (${media_turne_maior:,.2f})\n")
+       f.write("Q2:\n\n")
+       f.write(f"--- Turnê com maior média de faturamento bruto em um único ano: {turne_maior_media} (${media_turne_maior:,.2f})\n")
 
        artista_ano_unico = turne_ano_unico.groupby('Artist')['Actual gross'].mean().idxmax()
        media_faturamento_ano_unico = turne_ano_unico.groupby('Artist')['Actual gross'].mean().max()
-       f.write(f"Artista com maior média de faturamento em turnês de um único ano: {artista_ano_unico} (${media_faturamento_ano_unico:,.2f})\n")
+       f.write("Q3:\n\n")
+       f.write(f"--- Artista com maior média de faturamento em turnês de um único ano: {artista_ano_unico} (${media_faturamento_ano_unico:,.2f})\n")
    ```
 3. Geramos um gráfico de linhas mostrando o faturamento por ano da artista com maior somatório de faturamento bruto e salvamos como imagem.
    ```python
@@ -86,7 +89,7 @@
    plt.title(f"Faturamento por ano da turnê de {artista_maior_faturamento}")
    plt.xlabel('Ano')
    plt.ylabel('Faturamento Bruto (Actual gross)')
-   plt.savefig('/volume/faturamento_por_ano.png')
+   plt.savefig('/volume/Q4.png')
    ```
 4. Geramos um gráfico de colunas com as 5 artistas com mais shows na lista e salvamos como imagem.
    ```python
@@ -97,7 +100,7 @@
    plt.xlabel('Artista')
    plt.xticks(rotation=0)
    plt.ylabel('Numero de Shows')
-   plt.savefig('/volume/top_artistas_shows.png')
+   plt.savefig('/volume/Q5.png')
    ```
 
 ### Etapa 3 - Dockerfile Limpeza
