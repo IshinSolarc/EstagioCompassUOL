@@ -1,0 +1,9 @@
+Q1:
+
+--- Artista com maior média de faturamento: Taylor Swift ($381,518,786.50)
+Q2:
+
+--- Turnê com maior média de faturamento bruto em um único ano: The Eras Tour † ($13,928,571.00)
+Q3:
+
+--- Artista com maior média de faturamento em turnês de um único ano: Taylor Swift ($381,518,786.50)
