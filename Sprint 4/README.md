@@ -27,7 +27,9 @@ Junto da pasta do desafio, onde apliquei os conhecimentos adquiridos:
 # Certificados
 
 [AWS Partner: Cloud Economics](./Certificados/AWSCloudEconomics.pdf)
+
 [AWS Partner: Sales Accreditation](./Certificados/AWSSalesAccreditation.pdf)
+
 [AWS Cloud Quest: Cloud Practitioner](./Certificados/AWSCloudPractitioner.pdf)
 
 
