@@ -99,9 +99,3 @@
 3. Questionamento 3 - Qual a média de acessos por tipo de tecnologia nas empresas do grupo "OI" em 2010?
    [Resposta CSV](../Evidencias/q3_resultados.csv)
    ![Resposta Gráfico](../Evidencias/q3_grafico.png)
-
-## Evidências
-
-![Evidencia Bucket S3](../Evidencias/EvidenciaBucket.png)
-![Evidencia Conteudo no S3](../Evidencias/EvidenciaConteudoBucket.png)
-![Resultados no S3](../Evidencias/EvidenciaResultadosNoBucket.png)
