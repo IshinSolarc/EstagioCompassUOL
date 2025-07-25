@@ -1,0 +1,9 @@
+spark-shell
+
+val arquivo = sc.textFile("README.md")
+
+val constangens = arquivo.flatMap(line => line.split(" ")).map(word => (word, 1)).reduceByKey(_ + _)
+
+contagens.collect()
+
+contagens.collect().foreach(println)
