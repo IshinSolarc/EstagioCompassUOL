@@ -74,7 +74,7 @@ Nesse tópico, irei calcular o lucro médio dos filmes que os atores participara
     s3 = boto3.client('s3', region_name='us-east-1')
     bucket = 'desafiocarlosnishi'
 
-    data_atual = datetime.datetime.now().strftime('%Y-%m-%d')
+    data_atual = datetime.datetime.now().strftime('%Y/%m/%d')
 
     for arquivo in os.listdir(pasta_volume):
         caminho_arquivo = os.path.join(pasta_volume, arquivo)
@@ -165,7 +165,7 @@ Nesse tópico, irei calcular o lucro médio dos filmes que os atores participara
 
         nome_bucket = event['bucket']
         arquivo_filmes = event['arquivo_filmes']
-        data_atual = datetime.datetime.now().strftime('%Y-%m-%d')
+        data_atual = datetime.datetime.now().strftime('%Y/%m/%d')
         chave_TMDB = os.environ['TMDB_API_KEY']
         
         if not chave_TMDB:
