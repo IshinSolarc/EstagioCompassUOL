@@ -96,7 +96,7 @@ Nesse tópico, irei calcular o lucro médio dos filmes que os atores participara
         print(f"Sucesso: {nome_arquivo} enviado para S3")
     ```
 
-4. Após executar o container, os arquivos CSV são enviados para o bucket S3 na estrutura `Raw/Local/CSV/Movies/{data_atual}/` e `Raw/Local/CSV/Series/{data_atual}/`, onde `{data_atual}` é a data atual no formato `YYYY-MM-DD`.
+4. Após executar o container, os arquivos CSV são enviados para o bucket S3 na estrutura `Raw/Local/CSV/Movies/{data_atual}/` e `Raw/Local/CSV/Series/{data_atual}/`, onde `{data_atual}` é a data atual no formato `YYYY/MM/DD`, separando nas pastas correspondentes a data.
 
     ![Evidências do Envio](../Evidencias/EvidenciasEnvio.png)
 
