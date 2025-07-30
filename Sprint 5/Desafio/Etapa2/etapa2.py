@@ -13,7 +13,7 @@ def lambda_handler(event, context):
 
     nome_bucket = event['bucket']
     arquivo_filmes = event['arquivo_filmes']
-    data_atual = datetime.datetime.now().strftime('%Y-%m-%d')
+    data_atual = datetime.datetime.now().strftime('%Y/%m/%d')
     chave_TMDB = os.environ['TMDB_API_KEY']
     
     if not chave_TMDB:

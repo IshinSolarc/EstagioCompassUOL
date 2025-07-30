@@ -18,7 +18,7 @@ Nesse tópico, irei analisar a correlação entre a popularidade dos filmes e a 
 5. Linha do Tempo Comparativa
 Nesse tópico, a partir da média de popularidade e nota dos filmes que os atores participaram, irei criar uma linha do tempo comparativa para visualizar a evolução da popularidade e nota dos filmes ao longo do tempo, permitindo identificar tendências e padrões. Essa etapa planeja aproveitar das ferramentas de visualização do AWS QuickSight.
 
-5. Budget médio por ator.
+6. Budget médio por ator.
 Nesse tópico, irei calcular o budget médio dos filmes que os atores participaram, identificando qual ator tende participar em filmes com maior budget e qual ator tende participar em filmes com menor budget, utilizar de 'budget' para calcular o budget médio por ator, evitando filmes que não possuem 'budget'.
 
 7. Lucro médio por ator.
