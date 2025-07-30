@@ -7,7 +7,7 @@ pasta_volume = './volume'
 s3 = boto3.client('s3', region_name='us-east-1')
 bucket = 'desafiocarlosnishi'
 
-data_atual = datetime.datetime.now().strftime('%Y-%m-%d')
+data_atual = datetime.datetime.now().strftime('%Y/%m/%d')
 
 for arquivo in os.listdir(pasta_volume):
     caminho_arquivo = os.path.join(pasta_volume, arquivo)
