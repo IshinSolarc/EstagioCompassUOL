@@ -1,0 +1,15 @@
+Cachorro
+Chinchila
+Coelho
+Coelho-anão
+Furão
+Gato
+Gerbil
+Hamster
+Lagarto
+Peixe
+Porquinho-da-índia
+Pássaro
+Rato
+Serpente
+Tartaruga

@@ -12,7 +12,7 @@
 
 # Exercícios
 
-Nesta Sprint, realizei três exercícios práticos que me ajudaram a consolidar o conhecimento adquirido. Abaixo estão as pastas com os exercícios realizados:
+Nesta Sprint, realizei dois exercícios práticos que me ajudaram a consolidar o conhecimento adquirido. Abaixo estão as pastas com os exercícios realizados:
 - [Contador de palavras](./Exercicios/ContadorDePalavras/)
 - [TMDB](./Exercicios/TMDB/)
 
