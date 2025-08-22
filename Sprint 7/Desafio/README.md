@@ -34,30 +34,37 @@
    - **FatoParticipacao**: Tabela central que conecta filmes, artistas e tempo, contendo informações sobre profissão e personagem
 
    **Resultado do Job Run:**
+   
    ![](../Evidencias/EvidenciaJobRun.png)
 
 5. Após o processamento, foram criadas as seguintes tabelas na camada Refined:
 
    **Dimensão Tempo (DimTempo):**
+
    ![](../Evidencias/EvidenciaDimTempo.png)
 
    **Dimensão Filme (DimFilme):**
+
    ![](../Evidencias/EvidenciaDimFilme.png)
 
    **Dimensão Artista (DimArtista):**
+
    ![](../Evidencias/EvidenciaDimArtista.png)
 
    **Fato Participação (FatoParticipacao):**
+
    ![](../Evidencias/EvidenciaFatoParticipacao.png)
 
 6. Com essas tabelas, se forma o seguinte modelo dimensional:
    - O modelo organiza a participação de artistas, utilizando a `fato_participacao`, como o centro da estrutura.
    - Possui um esquema hibrido, com base formada em Star Schema e desnormalização, porém com conexões entre as dimensões com a DimTempo, tanto para auditoria quanto para análises temporais complexas que podem ser realizadas com a expansão do schema.
+
    ![](../Evidencias/DiagramaDimensional.png)
 
 7. Com o modelo dimensional criado, foi possível realizar consultas analíticas utilizando o AWS Athena, permitindo realizar as analises.
 
    **Query de teste no AWS Athena:**
+
    ![](../Evidencias/EvidenciaQueryAthena.png)
 
 8. O modelo dimensional criado permite análises como:
