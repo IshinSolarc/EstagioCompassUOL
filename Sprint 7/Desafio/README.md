@@ -23,7 +23,7 @@
    6. Escrita dos dados processados na camada Refined em formato Parquet.
 
    Foi utilizado os seguintes parâmetros de configuração:
-   - **--S3_INPUT_PATH_MOVIES**: `s3://desafiocarlosnishi/Trusted/Local/CSV/Movies/`
+   - **--S3_INPUT_PATH_MOVIES**: `s3://desafiocarlosnishi/Trusted/Local/Parquet/Movies/`
    - **--S3_INPUT_PATH_DADOSFILMES**: `s3://desafiocarlosnishi/Trusted/TMDB/Parquet/DadosFilmes/`
    - **--S3_REFINED_OUTPUT**: `s3://desafiocarlosnishi/Refined/`
 
@@ -34,7 +34,7 @@
    - **FatoParticipacao**: Tabela central que conecta filmes, artistas e tempo, contendo informações sobre profissão e personagem
 
    **Resultado do Job Run:**
-   
+
    ![](../Evidencias/EvidenciaJobRun.png)
 
 5. Após o processamento, foram criadas as seguintes tabelas na camada Refined:
