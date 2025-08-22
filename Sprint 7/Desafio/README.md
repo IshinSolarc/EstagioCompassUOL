@@ -53,7 +53,7 @@
 6. Com essas tabelas, se forma o seguinte modelo dimensional:
    - O modelo organiza a participação de artistas, utilizando a `fato_participacao`, como o centro da estrutura.
    - Possui um esquema hibrido, com base formada em Star Schema e desnormalização, porém com conexões entre as dimensões com a DimTempo, tanto para auditoria quanto para análises temporais complexas que podem ser realizadas com a expansão do schema.
-   ![](../Evidencias/EvidenciaModeloDimensional.png)
+   ![](../Evidencias/DiagramaDimensional.png)
 
 7. Com o modelo dimensional criado, foi possível realizar consultas analíticas utilizando o AWS Athena, permitindo realizar as analises.
 
@@ -74,4 +74,5 @@
    - Criação de novas dimensões ou atributos nas dimensões existentes pode ser explorada para enriquecer novas análises que esse modelo dimensional não buscou suportar.
 
 10. Resultado:
-   O modelo dimensional criado a partir do ETL separa os dados de forma objetiva a permitir a execução das análises que foram propostas na entrega 1, porém ainda há espaço para melhorias e ajustes que podem ser feitos para otimizar ainda mais o desempenho e a usabilidade do modelo.
+
+      O modelo dimensional criado a partir do ETL separa os dados de forma objetiva a permitir a execução das análises que foram propostas na entrega 1, porém ainda há espaço para melhorias e ajustes que podem ser feitos para otimizar ainda mais o desempenho e a usabilidade do modelo.
