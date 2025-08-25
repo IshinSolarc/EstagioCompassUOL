@@ -61,25 +61,29 @@
 
    ![](../Evidencias/DiagramaDimensional.png)
 
-7. Com o modelo dimensional criado, foi possível realizar consultas analíticas utilizando o AWS Athena, permitindo realizar as analises.
+7. Em seguida é salvo as tabelas na camada Refined do bucket S3.
+
+   ![](../Evidencias/EvidenciaS3.png)
+
+8. Com o modelo dimensional inserido, foi possível realizar consultas analíticas utilizando o AWS Athena, permitindo realizar as analises.
 
    **Query de teste no AWS Athena:**
 
    ![](../Evidencias/EvidenciaQueryAthena.png)
 
-8. O modelo dimensional criado permite análises como:
+9. O modelo dimensional criado permite análises como:
    - Quantidade de filmes por ator ao longo do tempo
    - Análise de receita e orçamento dos filmes por ator
    - Distribuição temporal das participações dos atores
    - Análise de popularidade e avaliações dos filmes por ator
    - Auditoria de quando houve nova ingestão de dados a partir da variável data_insercao_sk presente nas dimensões
 
-9. O que pode ser mudado/melhorado:
+10. O que pode ser mudado/melhorado:
    - Pode ser inserida uma abordagem de versionamento de dados, permitindo rastrear alterações ao longo do tempo, implementando SCD Tipo 2.
    - As participações podem ser particionadas por ano e mês da ingestão, facilitando consultas específicas e melhorando a performance, ao se preparar para grandes volumes de dados, logo que participações podem crescer rapidamente.
    - A inclusão de metadados adicionais, como as informações sobre a origem dos dados (ex: Banco origem) e a qualidade dos mesmos (ex: accuracy), pode ser considerada para melhorar a governança dos dados.
    - Criação de novas dimensões ou atributos nas dimensões existentes pode ser explorada para enriquecer novas análises que esse modelo dimensional não buscou suportar.
 
-10. Resultado:
+11. Resultado:
 
       O modelo dimensional criado a partir do ETL separa os dados de forma objetiva a permitir a execução das análises que foram propostas na entrega 1, porém ainda há espaço para melhorias e ajustes que podem ser feitos para otimizar ainda mais o desempenho e a usabilidade do modelo.
